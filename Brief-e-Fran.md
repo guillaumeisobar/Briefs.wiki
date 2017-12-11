@@ -9,7 +9,7 @@ Jean marc Monteil est à l’origine de cet AO E-Fran qui s’inscrit dans le pr
 Les projets sont opérationnels depuis la rentrée: projets de recherche, 40aine de thèses, entreprises, start ups est et implique le terrain (écoles, professeurs selon les projets). Ces projets durent de 3 à 4 ans et prévoient une valorisation.diffusion à travers une plateforme en ligne qui vise à permettre des échanges entre les 22 projets, Réunion colloque scientifique en janvier prochain. Ces acteurs ne se connaissent pas, la plateforme vise aussi à mettre en contact ces acteurs.
 La P vise aussi à faire connaitre et à diffuser des résultats de la recherche qui peuvent mettre 3-4 ans à sortir mais des avant des infos scientifiques peuvent être diffusées sur la P.
 
-**## //Les Livrables**
+##**//Les Livrables**
 
 Une video motion de présentation des deux premiers onglets du menu de nav (voir wireframes dans //Elements annexes)
 
