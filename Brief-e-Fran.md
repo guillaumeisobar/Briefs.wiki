@@ -19,6 +19,8 @@ Une video motion de présentation des deux premiers onglets du menu de nav (voir
 La homepage elle même sous format PSD/JPEG
   
 La maquette des fiches projets (au nombre de 22 mais on n'en présente que 4 ou 5, le contenu va nous etre fourni par le client)
+
+La charte a respecter/décliner est celle du site de l'école numérique (Voir //Annexes)
   
 ## **//Le planning général**
 
